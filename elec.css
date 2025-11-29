@@ -1,0 +1,84 @@
+body {
+    background: url(https://media.istockphoto.com/id/484579702/photo/concept-for-spend-on-electricity.jpg?s=612x612&w=0&k=20&c=EzI2eo1-ns9ULN-fkhae07ek2YvPguGe-r9jmQn7uCA=);
+    font-family: Arial, sans-serif;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.container {
+    width: 360px;
+    margin: 50px auto;
+    padding: 22px;
+    background: #fffaf2;  
+    border-radius: 12px;
+    border: 1px solid #c8b79e;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+h2 {
+    color: #5a3e2b; 
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #8a5b3d; 
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+table {
+    width: 100%;
+    margin: 15px 0;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 2px solid #d6c8b3;
+}
+
+th {
+    background: #efe5d5;
+    color: #5b3a26;
+    padding: 8px;
+}
+
+td {
+    padding: 8px;
+    color: #4a4a4a;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #c6b49b;
+    margin-bottom: 12px;
+    background: #fdf8f0;
+}
+
+input:focus {
+    outline: none;
+    border: 1px solid #8a5b3d;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    background: #8a5b3d; 
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #6f442b; 
+}
+
+#result {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #5b3a26;
+}
